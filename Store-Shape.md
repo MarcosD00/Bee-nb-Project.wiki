@@ -1,3 +1,5 @@
+```js
+
 store = {
   session: {},
   spots: {
@@ -69,3 +71,5 @@ store = {
     },
   },
 };
+
+```
